@@ -1,0 +1,34 @@
+body {
+    font-family: sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 20px ;
+}
+
+#grid-container {
+    display: grid;
+    border: 1px black solid;
+    width: 500px; /*Adjust as needed */
+    height: 400px; /*Adjust as needed */
+    margin-top: 20px;
+}
+
+.grid-square {
+    background-color: white;
+    border: 1px solid #eee; /*optional: subtle border for visibility */
+}
+
+.grid-square.hovered {
+    background-color: black; /*change color on hover*/
+}
+
+.controls {
+    margin-bottom: 10px;
+}
+
+button {
+    padding: 8px 15px;
+    margin:0 5px;
+    cursor: pointer;
+}
